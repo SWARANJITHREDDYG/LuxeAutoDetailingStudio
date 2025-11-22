@@ -7,29 +7,71 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header>
-    <h2>🚗 Luxe Auto Detailing Studio</h2>
-    <nav>
+  <!-- Header -->
+  <header class="navbar">
+    <div class="logo">🚗 Luxe Auto Detailing Studio</div>
+    <button class="menu-toggle" id="menu-btn">&#9776;</button>
+    <nav class="nav-links" id="nav-links">
       <a href="index.html">Home</a>
-      <a href="services.html">Services</a>
-      <a href="contact.html">Contact</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
 
-  <main>
-    <section class="hero">
-      <h1>Premium Auto Detailing & Luxury Shine</h1>
-      <p>Your car deserves a showroom finish ✨</p>
-      <button id="quoteBtn">Get Free Luxe Quote!</button>
-    </section>
-  </main>
+  <!-- Hero Slider -->
+  <section class="hero-slider">
+    <div class="slide fade">
+      <img src="https://images.unsplash.com/photo-1605559424843-9b0a74f5e03e?auto=format&fit=crop&w=1600&q=80" alt="Car Detailing Exterior" />
+      <div class="text">Exterior Perfection for Every Ride</div>
+    </div>
+    <div class="slide fade">
+      <img src="https://images.unsplash.com/photo-1597004893114-c8dcba1b2c5b?auto=format&fit=crop&w=1600&q=80" alt="Interior Cleaning" />
+      <div class="text">Interior Luxury Meets Precision</div>
+    </div>
+    <div class="slide fade">
+      <img src="https://images.unsplash.com/photo-1612730878246-69f3c3dbbb0c?auto=format&fit=crop&w=1600&q=80" alt="Ceramic Coating" />
+      <div class="text">Mirror-Like Ceramic Coating Finish</div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="services" id="services">
+    <h2>Our Signature Services</h2>
+    <div class="service-grid">
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1571607388263-0e1d03f4a4a0?auto=format&fit=crop&w=800&q=80" alt="Exterior Polish">
+        <h3>Exterior Polish</h3>
+        <p>Bring back your car’s original shine with our advanced paint correction and polish.</p>
+      </div>
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1589395937772-fbdde0b8f48c?auto=format&fit=crop&w=800&q=80" alt="Interior Detailing">
+        <h3>Interior Detailing</h3>
+        <p>Deep cleaning and conditioning for a fresh, luxurious cabin experience.</p>
+      </div>
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1621983609131-f9e79a3ccbc1?auto=format&fit=crop&w=800&q=80" alt="Ceramic Coating">
+        <h3>Ceramic Coating</h3>
+        <p>Long-lasting gloss and protection that keeps your car spotless and shiny.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <h2>Book Your Appointment</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Luxe Auto Detailing Studio | All Rights Reserved</p>
+  </footer>
 
   <script src="main.js" defer></script>
 </body>
 </html>
-git init
-git add .
-git commit -m "Task-1: Basic page with JS alert"
-git branch -M main
-git remote add origin https://github.com/YOURUSERNAME/LuxeAutoDetailingStudio.git
-git push -u origin main
